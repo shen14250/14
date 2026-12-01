@@ -1,0 +1,45 @@
+{
+  "_note": "完整结果骨架与受控词表，不是正式案例答案；占位符须替换为本次实际断言。",
+  "_relation_vocabulary": {
+    "reports": "报告观察或事实",
+    "improves": "在指标上提升",
+    "reduces": "在指标上降低",
+    "correlates_with": "相关而非因果",
+    "causes": "原文明确支持的因果",
+    "outperforms": "优于明确对照",
+    "uses": "使用方法、材料或工具",
+    "is_instance_of": "属于某类",
+    "no_effect": "未观察到显著影响",
+    "equivalent_to": "等价或无显著差异"
+  },
+  "case_id": "<from /input/case.json>",
+  "status": "success | partial | failed",
+  "status_reason": "<完成范围与状态原因>",
+  "output_contract": {},
+  "nanopubs": [
+    {
+      "id": "NP001",
+      "assertion": {
+        "subject": "<单一断言主体>",
+        "predicate": "<受控关系词>",
+        "object": "<客体、指标或结果>",
+        "qualifier": "<方向、幅度、显著性及其他限定>",
+        "context": "<实验条件、对照与适用范围>"
+      },
+      "evidence": {"quote": "<逐字最小充分证据>", "anchor": "<具体原文位置>", "type": "direct | indirect"},
+      "provenance": {
+        "title": "<论文标题>",
+        "authors": ["<作者；未知则空数组并在 uncertainty 说明>"],
+        "year": "<年份或 unknown>",
+        "version": "<版本或 unknown>",
+        "doi": "<DOI 或 unknown>",
+        "identifier": "<其他标识符或 unknown>"
+      },
+      "confidence": {"level": "high | medium | low", "reason": "<置信依据>"},
+      "flags": []
+    }
+  ],
+  "sources": [{"path": "<实际材料路径>", "how": "<读取方式>"}],
+  "uncertainty": [{"item": "<证据或元数据缺口>", "why": "<原因>", "action": "<处置>"}],
+  "change_log": [{"time": "<ISO 时间>", "what": "<改动>", "why": "<原因>"}]
+}
